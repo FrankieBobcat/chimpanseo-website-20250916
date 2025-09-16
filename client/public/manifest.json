@@ -1,0 +1,23 @@
+{
+  "name": "ChimpanSEO - Strategic SEO Services",
+  "short_name": "ChimpanSEO",
+  "description": "Strategic SEO services to help businesses rank higher, attract organic traffic, and improve conversion rates.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7DBE00",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Core green palette - refined */
+  --color-green-base: #8cc63f;
+  --color-green-dark: #679033;
+  --color-green-light: #aad875;
+  --color-green-lightest: #e8f4da;
+  
+  /* New vibrant green accents - replacing #b1ff2e */
+  --color-vibrant-green: #7dbe00;
+  --color-vibrant-green-light: #9adb24;
+  --color-vibrant-green-lighter: #c7ed87;
+  
+  /* Text colors */
+  --color-black: #1d1d1d;
+  --color-dark-gray: #3a3a3a;
+  
+  /* Neutral and white colors for better contrast */
+  --color-white: #ffffff;
+  --color-off-white: #f8f9fa;
+  --color-light-gray: #e9ecef;
+  --color-lighter-gray: #f2f2f2;
+  --color-neutral-gray: #ced4da;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  
+  /* Improved focus states for all users */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-2 outline-offset-2 outline-green-base;
+  }
+}
